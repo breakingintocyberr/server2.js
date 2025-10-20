@@ -1,0 +1,27 @@
+/* Body styling */
+body {
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Container for GIF and text */
+.gif-container {
+    position: relative;   /* Reference for absolute children */
+    display: inline-block; /* Shrink-wrap to the GIF size */
+}
+
+/* Text overlay */
+.gif-container p {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Perfect centering */
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+}
