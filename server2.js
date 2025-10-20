@@ -1,8 +1,14 @@
 const express = require('express');
 const app = express();
 
+const PORT = process.env.PORT || 3000;
+
+app.use(express.static(path.join(__dirname, 'public')));
+
+app.get('/', (req, res) => {
+  res.sendFile(path.join(__dirname, 'public', 'index.html'));
+});
+
 console.log("Server file is executing...");
 
-app.use(express.static('public'));
-
-app.listen(3002, () => console.log('Server running at http://localhost:3002/'));
+app.listen(PORT, () => console.log('Server running on port ${PORT}'));
